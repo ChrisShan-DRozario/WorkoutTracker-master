@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#002e52",
+                    "surface-dim": "#0e0e0e",
+                    "on-error-container": "#ffa8a3",
+                    "on-primary-fixed": "#003f43",
+                    "outline": "#777575",
+                    "primary-fixed-dim": "#00deec",
+                    "inverse-on-surface": "#565554",
+                    "inverse-surface": "#fcf8f8",
+                    "surface-bright": "#2c2c2c",
+                    "background": "#0e0e0e",
+                    "surface-tint": "#8ff5ff",
+                    "on-surface-variant": "#adaaaa",
+                    "primary-dim": "#00deec",
+                    "on-tertiary-fixed-variant": "#003b68",
+                    "tertiary-fixed-dim": "#51a7fe",
+                    "tertiary-dim": "#4aa2f9",
+                    "outline-variant": "#494847",
+                    "on-primary": "#005d63",
+                    "primary-fixed": "#00eefc",
+                    "on-secondary-fixed-variant": "#903100",
+                    "error-dim": "#d7383b",
+                    "on-tertiary-fixed": "#001930",
+                    "secondary-dim": "#ff7439",
+                    "primary": "#8ff5ff",
+                    "on-primary-container": "#005359",
+                    "error-container": "#9f0519",
+                    "on-secondary-container": "#fff6f3",
+                    "secondary-container": "#a73a00",
+                    "secondary-fixed-dim": "#ffb194",
+                    "on-background": "#ffffff",
+                    "primary-container": "#00eefc",
+                    "on-primary-fixed-variant": "#005e64",
+                    "surface-container-high": "#201f1f",
+                    "secondary-fixed": "#ffc4af",
+                    "tertiary-container": "#4aa2f9",
+                    "secondary": "#ff7439",
+                    "surface-container-lowest": "#000000",
+                    "tertiary": "#65afff",
+                    "tertiary-fixed": "#72b5ff",
+                    "error": "#ff716c",
+                    "surface-container-highest": "#262626",
+                    "on-error": "#490006",
+                    "inverse-primary": "#006a71",
+                    "surface-container-low": "#131313",
+                    "surface-container": "#1a1919",
+                    "surface": "#0e0e0e",
+                    "on-tertiary-container": "#00213e",
+                    "surface-variant": "#262626",
+                    "on-surface": "#ffffff",
+                    "on-secondary": "#3f1100",
+                    "on-secondary-fixed": "#611e00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-glass {
+            background: rgba(32, 31, 31, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .kinetic-gradient-text {
+            background: linear-gradient(to right, #8ff5ff, #00eefc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(143, 245, 255, 0.2);
+        }
+        /* Custom scrollbar for dark theme */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #0e0e0e; }
+        ::-webkit-scrollbar-thumb { background: #262626; border-radius: 10px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen overflow-x-hidden">
+<!-- Hero Background Section -->
+<div class="fixed inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/60 to-background z-10"></div>
+<img alt="Workout Energy" class="w-full h-full object-cover" data-alt="Intense high-contrast shot of a determined athlete performing battle rope slams in a dark, moody industrial gym with cool blue volumetric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvSeG1eBwpiYJ_4M7_Q47Aze4vYvI6AH5ZPnrcEEU7OaXd66T1FXy1LLaaDedCabm-4aNqnVTQCRToVEq0icu05zQNgTGVHizBXmBUIKh3A99J4Reg_857tJU7jaqUS832URtjla9GJ94FCl-ecLVl8eDfG7TS4e8AxhZgzxS-PulTpl0ljq0TEZhk7v66U1bsNPIIPrJLY2MgZ02usiGkwPeJzD3jXAvbKSLEBxJ2TQzV2RSTFm30CkNNFvOm7345NTMXAVXA5GY"/>
+</div>
+<!-- Onboarding Flow Container -->
+<main class="relative z-20 min-h-screen flex flex-col items-center justify-center px-6 py-12 md:py-24 max-w-4xl mx-auto">
+<!-- Branding Header -->
+<header class="mb-12 text-center">
+<h1 class="font-headline text-5xl md:text-7xl font-black italic tracking-tighter text-primary drop-shadow-[0_0_15px_rgba(0,240,255,0.4)] mb-2">KINETIC</h1>
+<p class="font-headline text-on-surface-variant tracking-[0.2em] text-xs font-bold uppercase">Ignite Your Performance</p>
+</header>
+<!-- Form Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 w-full">
+<!-- Left Column: User Profile -->
+<div class="md:col-span-7 flex flex-col gap-6">
+<section class="kinetic-glass p-8 rounded-xl border border-outline-variant/20 shadow-2xl">
+<div class="mb-8">
+<h2 class="font-headline text-3xl font-bold tracking-tight mb-2 uppercase">Initial Calibration</h2>
+<div class="h-1 w-12 bg-primary rounded-full"></div>
+</div>
+<form class="space-y-6">
+<!-- Name Field -->
+<div class="group">
+<label class="block font-headline text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mb-2 ml-1">Athlete Name</label>
+<div class="relative">
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 font-headline font-bold text-primary placeholder:text-outline-variant transition-all focus:ring-1 focus:ring-primary" placeholder="ENTER FULL NAME" type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline-variant">fingerprint</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Age Field -->
+<div class="group">
+<label class="block font-headline text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mb-2 ml-1">Current Age</label>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 font-headline font-bold text-primary placeholder:text-outline-variant focus:ring-1 focus:ring-primary" placeholder="25" type="number"/>
+</div>
+<!-- Gender Toggle Component -->
+<div class="group">
+<label class="block font-headline text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mb-2 ml-1">Gender Class</label>
+<div class="flex bg-surface-container-highest p-1 rounded-lg h-[56px]">
+<button class="flex-1 bg-primary text-on-primary font-headline font-bold text-xs rounded-md transition-all active:scale-95" type="button">MALE</button>
+<button class="flex-1 text-on-surface-variant font-headline font-bold text-xs rounded-md transition-all hover:text-on-surface active:scale-95" type="button">FEMALE</button>
+</div>
+</div>
+</div>
+</form>
+</section>
+<!-- CTA -->
+<button class="w-full h-16 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-black italic text-xl tracking-widest rounded-full shadow-[0_8px_32px_rgba(0,240,255,0.3)] hover:scale-[1.02] active:scale-95 transition-all uppercase">
+                    Initialize Profile
+                </button>
+</div>
+<!-- Right Column: Fair-Play Logic -->
+<div class="md:col-span-5">
+<section class="h-full kinetic-glass p-8 rounded-xl border border-outline-variant/10 flex flex-col relative overflow-hidden">
+<!-- Tech Decoration -->
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary/10 blur-3xl rounded-full -mr-10 -mt-10"></div>
+<div class="mb-6 flex items-center justify-between">
+<h3 class="font-headline text-lg font-bold tracking-tight uppercase text-secondary">Fair-Play Algorithm</h3>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<div class="space-y-4 flex-grow">
+<div class="space-y-2">
+<p class="text-sm text-on-surface leading-relaxed font-medium">
+                                KINETIC utilizes a proprietary <span class="text-secondary font-bold">Fair-Play</span> scoring system that normalizes performance across demographics.
+                            </p>
+<div class="h-[1px] w-full bg-gradient-to-r from-secondary/40 to-transparent"></div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-xs mt-1 text-on-surface-variant">monitoring</span>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                                Our algorithm adjusts intensity targets based on your <span class="text-on-surface">Biometric Baseline</span> (Age/Weight/Gender) to ensure a level playing field.
+                            </p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-xs mt-1 text-on-surface-variant">bolt</span>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                                Whether you're a seasoned pro or a rookie, your <span class="text-on-surface italic uppercase">Effort Score</span> is calculated against your personal potential, not others.
+                            </p>
+</div>
+</div>
+<!-- Visual Data Placeholder -->
+<div class="mt-8 pt-6 border-t border-outline-variant/10">
+<div class="flex items-end justify-between gap-1 h-12">
+<div class="w-full bg-surface-container-highest rounded-t-sm h-1/4"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-2/4"></div>
+<div class="w-full bg-secondary rounded-t-sm h-full shadow-[0_0_8px_rgba(255,116,57,0.4)]"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-3/4"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-2/4"></div>
+<div class="w-full bg-surface-container-highest rounded-t-sm h-1/2"></div>
+</div>
+<p class="text-[8px] font-bold tracking-[0.3em] text-center mt-3 text-outline-variant uppercase">Adaptive Resistance Matrix</p>
+</div>
+</section>
+</div>
+</div>
+<!-- Footer Help -->
+<footer class="mt-12 text-center max-w-md">
+<p class="text-[10px] text-on-surface-variant font-bold tracking-widest uppercase opacity-60">
+                By initializing, you agree to our performance protocols and biometric data processing.
+            </p>
+</footer>
+</main>
+<!-- Visual Edge Accents -->
+<div class="fixed top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary opacity-30 z-50"></div>
+<div class="fixed bottom-10 right-10 z-10 pointer-events-none opacity-20">
+<span class="material-symbols-outlined text-[120px] text-primary" style="font-variation-settings: 'wght' 100;">settings_motion_mode</span>
+</div>
+</body></html>

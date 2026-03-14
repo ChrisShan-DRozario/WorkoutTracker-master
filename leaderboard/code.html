@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#002e52",
+                        "surface-dim": "#0e0e0e",
+                        "on-error-container": "#ffa8a3",
+                        "on-primary-fixed": "#003f43",
+                        "outline": "#777575",
+                        "primary-fixed-dim": "#00deec",
+                        "inverse-on-surface": "#565554",
+                        "inverse-surface": "#fcf8f8",
+                        "surface-bright": "#2c2c2c",
+                        "background": "#0e0e0e",
+                        "surface-tint": "#8ff5ff",
+                        "on-surface-variant": "#adaaaa",
+                        "primary-dim": "#00deec",
+                        "on-tertiary-fixed-variant": "#003b68",
+                        "tertiary-fixed-dim": "#51a7fe",
+                        "tertiary-dim": "#4aa2f9",
+                        "outline-variant": "#494847",
+                        "on-primary": "#005d63",
+                        "primary-fixed": "#00eefc",
+                        "on-secondary-fixed-variant": "#903100",
+                        "error-dim": "#d7383b",
+                        "on-tertiary-fixed": "#001930",
+                        "secondary-dim": "#ff7439",
+                        "primary": "#8ff5ff",
+                        "on-primary-container": "#005359",
+                        "error-container": "#9f0519",
+                        "on-secondary-container": "#fff6f3",
+                        "secondary-container": "#a73a00",
+                        "secondary-fixed-dim": "#ffb194",
+                        "on-background": "#ffffff",
+                        "primary-container": "#00eefc",
+                        "on-primary-fixed-variant": "#005e64",
+                        "surface-container-high": "#201f1f",
+                        "secondary-fixed": "#ffc4af",
+                        "tertiary-container": "#4aa2f9",
+                        "secondary": "#ff7439",
+                        "surface-container-lowest": "#000000",
+                        "tertiary": "#65afff",
+                        "tertiary-fixed": "#72b5ff",
+                        "error": "#ff716c",
+                        "surface-container-highest": "#262626",
+                        "on-error": "#490006",
+                        "inverse-primary": "#006a71",
+                        "surface-container-low": "#131313",
+                        "surface-container": "#1a1919",
+                        "surface": "#0e0e0e",
+                        "on-tertiary-container": "#00213e",
+                        "surface-variant": "#262626",
+                        "on-surface": "#ffffff",
+                        "on-secondary": "#3f1100",
+                        "on-secondary-fixed": "#611e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #8ff5ff 0%, #005359 100%);
+        }
+        .gold-glow {
+            filter: drop-shadow(0 0 12px rgba(255, 215, 0, 0.4));
+        }
+        .neon-border-primary {
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+        }
+        ::-webkit-scrollbar {
+            width: 0px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/80 backdrop-blur-xl bg-gradient-to-b from-[#131313] to-transparent shadow-[0_4px_24px_rgba(0,240,255,0.15)] flex justify-between items-center px-6 h-20 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full border border-primary/30 flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a focused male athlete with subtle sweat, dramatic cinematic lighting in a dark gym setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIc1yEciRqJG5nWD-LSRC0jq7ArOhPqDYHAfTl3cUYhcrCNizuplxQKNQNqIgrM8S3BhN2UFqPBVQa7DbvYuEhliCljTXk9bIa7yxLz5bdPyn2ShV9a9lHGJCZ5ngumXezOSLTp0X93PK2HuPQ_5lhBzMJ2y2jZTYzxl9i0bUc3E1LaTSw3JId9qvuaG8op7ScnnTa71amAYbO2l8S0QfKKtU54BjQacb9gaqzrGx_Hj0-dWQKQ0bkwLqz-Zm7sM7IeU-zUwVDs90"/>
+</div>
+</div>
+<h1 class="text-2xl font-black italic tracking-tighter text-[#00F0FF] font-['Space_Grotesk'] uppercase">KINETIC</h1>
+<button class="text-[#00F0FF] hover:text-[#00F0FF] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-44 px-6 max-w-2xl mx-auto">
+<!-- Hero Title Section -->
+<div class="mb-10">
+<h2 class="font-headline text-5xl font-black tracking-tighter uppercase leading-none">
+                THE <span class="text-primary italic">ELITE</span><br/>LEADERBOARD
+            </h2>
+<p class="font-label text-on-surface-variant text-sm mt-2 tracking-widest uppercase">Global Rank: #1,248 • Top 4%</p>
+</div>
+<!-- Filter Tabs -->
+<div class="flex gap-2 mb-10 overflow-x-auto no-scrollbar py-2">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-headline font-bold text-sm tracking-tight whitespace-nowrap active:scale-95 transition-transform">
+                GLOBAL
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant px-6 py-2 rounded-full font-headline font-bold text-sm tracking-tight whitespace-nowrap hover:bg-surface-bright transition-colors">
+                PUSH-UPS
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant px-6 py-2 rounded-full font-headline font-bold text-sm tracking-tight whitespace-nowrap hover:bg-surface-bright transition-colors">
+                SPRINT
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant px-6 py-2 rounded-full font-headline font-bold text-sm tracking-tight whitespace-nowrap hover:bg-surface-bright transition-colors">
+                CLIMB
+            </button>
+</div>
+<!-- Podium Section (Top 3) -->
+<div class="grid grid-cols-3 items-end gap-2 mb-12">
+<!-- Silver (Rank 2) -->
+<div class="flex flex-col items-center group">
+<div class="relative mb-3">
+<div class="w-16 h-16 rounded-full border-2 border-slate-400 p-1 bg-surface-container-low overflow-hidden">
+<img alt="Rank 2" class="w-full h-full object-cover rounded-full" data-alt="Athletic woman in gym gear training, medium shot, high contrast studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoRp4f3NTDD23m1Jcehn_7X2ZHvaWYx6NF3-IsttrCC4aUem780aT0UcUEeNQ07QTokWI0OtM9gRAxA__pYG2EiVKfEo3kkEO3N8CEVAizupxgeSEZ24VQ-EFjrtovI3A4YzxDRXXdXBwRMhaBBFv1FbaLLxw3_689Tf_o1T1LXp_7DnPLJ3vHlquFLI00x3pAfzDDnj9giZaYrUreJpR94d548y13i8dCcyzC72jeGl8n47y0E6DD3cWmGba3YUmMv2Sr8dXrGWc"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-slate-400 text-on-surface font-headline font-bold text-[10px] px-2 py-0.5 rounded-full">2ND</div>
+</div>
+<span class="font-headline font-bold text-xs uppercase truncate w-full text-center">ARIS.V</span>
+<span class="font-headline text-slate-400 text-lg font-black italic">14.2K</span>
+</div>
+<!-- Gold (Rank 1) -->
+<div class="flex flex-col items-center transform -translate-y-4">
+<div class="relative mb-4">
+<div class="w-24 h-24 rounded-full border-4 border-secondary p-1 bg-surface-container-low overflow-hidden gold-glow">
+<img alt="Rank 1" class="w-full h-full object-cover rounded-full" data-alt="Strong male athlete intensely lifting weights in dark gritty gym environment, dramatic neon orange highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqxQeWYYYnc2l5eUaddlagVbOQEORCZlr1du1IYugHMufQVfDl22Bcs6vlSEr1FpKe2hM3HGrRj22-MpikdOlcWZwpBrYkIwzMCYnmcSLxCbupDPl3A6hE1FWFIJqYR6E8s_Q4yeQBYRGdwpC49alnx1pj7JldmzUdB6rw6W8k7kmp3kxlaocI4JQrrxPZwQ1tLv7wuqWTcM9JOxl7JFsUuj5Pa1uwGRZZjtF3yUc6Dlc7Yaexck8YlKjEU5GdNqT5pZR70s1wpH4"/>
+</div>
+<div class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-secondary text-on-secondary font-headline font-black text-xs px-3 py-1 rounded-full shadow-lg">WINNER</div>
+</div>
+<span class="font-headline font-black text-sm uppercase tracking-tight text-secondary">MAX_VOID</span>
+<span class="font-headline text-secondary text-3xl font-black italic tracking-tighter">16.8K</span>
+</div>
+<!-- Bronze (Rank 3) -->
+<div class="flex flex-col items-center">
+<div class="relative mb-3">
+<div class="w-16 h-16 rounded-full border-2 border-amber-700 p-1 bg-surface-container-low overflow-hidden">
+<img alt="Rank 3" class="w-full h-full object-cover rounded-full" data-alt="Female crossfit athlete sitting on weight bench, focused expression, dark warehouse gym background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYOqvsb9flvKyf2iY7ZEs-BzcQYehSdPqbLyTfE8pQr_UsjJQBp7LdKeZGCx68qYadxlMCGfwdvmJ5iiYgKTOgo-rMRXdxQgDtcB9Bez30aU3NW7qEw3jFX94d18lDmkIqnk4kLn6phJX4tc8op5roRsmkTsDjDUO8PjcoCJWPirmiV1LNPl1UxukLrS3IV4zsyBdSclOKuRZF6EIreD_pnjPkhwfGzCx57TgwpwRzD9AfcZBRj05SOj9zMZC0AciQ3fdmXQ1DER4"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-amber-700 text-on-surface font-headline font-bold text-[10px] px-2 py-0.5 rounded-full">3RD</div>
+</div>
+<span class="font-headline font-bold text-xs uppercase truncate w-full text-center">K_DARE</span>
+<span class="font-headline text-amber-700 text-lg font-black italic">13.5K</span>
+</div>
+</div>
+<!-- Scrollable List -->
+<div class="space-y-3">
+<!-- List Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl group hover:bg-surface-container-high transition-all">
+<div class="flex items-center gap-4">
+<span class="font-headline font-black italic text-on-surface-variant group-hover:text-primary transition-colors">04</span>
+<div class="w-12 h-12 rounded-full overflow-hidden border border-outline-variant">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Muscular person from behind, professional workout photography, high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_IwikwIqFJZkVkjCZKFeG9xpgbtVxfhO0Ijw60GDFsuSd-frGdN-Djoa-VOGu9nW1yaiiPb9972aI-TEbM72wcPsnc39TPg-AfvZdL--FdYV2P6_LWza5ErESWla-SDQudq9Wh4ug1huQZvAsn9qN66RM26lK1xq3SCmhvy9-lnWpaGtXqdav25x5OwhYc-YHJRNga37LWh9M5KD2AXqsziP4HK6VWDqYkQGYmUgHbqxMIjEHvvugATHMzE0MRIwp1zTeUXslwLE"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm uppercase">STORM_RAIDER</h4>
+<p class="font-label text-[10px] text-on-surface-variant tracking-wider uppercase">Level 42 Striker</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline font-black italic text-lg text-primary">12.1K</span>
+<p class="font-label text-[10px] text-on-surface-variant">XP</p>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl group hover:bg-surface-container-high transition-all">
+<div class="flex items-center gap-4">
+<span class="font-headline font-black italic text-on-surface-variant group-hover:text-primary transition-colors">05</span>
+<div class="w-12 h-12 rounded-full overflow-hidden border border-outline-variant">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Close up face of a man sweating after intense training, dramatic side lighting, dark tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYi4PjxTVXTpn4e9MoSrhoWm4UxQ9tVa6nJcXH5NZpKoKU-Urr8wp9qEMZa1L52GxoRJdlx4N2kNZAphtqHaEcrusASRrzeI5iwCP7myA_UUcQqqpOXRGVIofvhXH5RIJBBznxCMbRU9SmfYoRhS8QzQI6UV7StyrGJvUvanuLgGSpiqZYnSSgnV2rSDXuvtyg-k8eYpp_CdEmakXe05FwVtQJJfqp9rgiqDJ0Ot14BSU8rnvG6k4kH0UZgZm2FbeBJQJ7o1Qy898"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm uppercase">CYBER_ATHL</h4>
+<p class="font-label text-[10px] text-on-surface-variant tracking-wider uppercase">Vanguard Elite</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline font-black italic text-lg text-primary">11.8K</span>
+<p class="font-label text-[10px] text-on-surface-variant">XP</p>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl group hover:bg-surface-container-high transition-all">
+<div class="flex items-center gap-4">
+<span class="font-headline font-black italic text-on-surface-variant group-hover:text-primary transition-colors">06</span>
+<div class="w-12 h-12 rounded-full overflow-hidden border border-outline-variant">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Athletic legs in motion on a treadmill, blurred movement, dark high performance aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC58yHSb2q4XGe1xpzkFj9-D97Dq5arLODqjZdwlswAggnyRy_9MXe1Lo-ggPw41y6xyREga1OthbOwC4r4mTiw6fvoR9_S1mahqld7fCivsdo8DQY5sz85L3LOrEk0Prgh_H4BpwtOAVs84TlxDKp2FcsWp9yHIQnGsby8OcecF38sx0r_cwu84sAibWWWR-rs_bahRdN8tdkJ5EgkINaXpTPtQ-Cdrw-OkdiQyWl57CzCzdEAWjVwvzPRXo0sjybEm4lIVEXEtIo"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm uppercase">ZEN_MODE</h4>
+<p class="font-label text-[10px] text-on-surface-variant tracking-wider uppercase">Calisthenics Pro</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline font-black italic text-lg text-primary">10.4K</span>
+<p class="font-label text-[10px] text-on-surface-variant">XP</p>
+</div>
+</div>
+<div class="flex items-center justify-center py-4">
+<div class="w-1 h-1 rounded-full bg-outline-variant mx-1"></div>
+<div class="w-1 h-1 rounded-full bg-outline-variant mx-1"></div>
+<div class="w-1 h-1 rounded-full bg-outline-variant mx-1"></div>
+</div>
+</div>
+</main>
+<!-- Sticky Your Rank Bar -->
+<div class="fixed bottom-20 left-0 w-full px-4 pb-4 z-40">
+<div class="kinetic-gradient rounded-full p-0.5 shadow-[0_0_30px_rgba(0,240,255,0.3)]">
+<div class="bg-surface-container-lowest rounded-full py-4 px-6 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="font-headline font-black italic text-xl text-primary">1248</span>
+<div class="w-10 h-10 rounded-full border-2 border-primary/40 p-0.5 overflow-hidden">
+<img alt="User" class="w-full h-full object-cover rounded-full" data-alt="Profile photo of the user, male athlete with athletic physique, moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVELp_JosLmqXwWO5Ey8kjkcRzmyw4N5UL_Q6t6MKysEzEI2k4FUmjJ9B3tZBly6BLd3Wf31Dpul8BvrI16TQ503afzd8Zy5ChcIViNBaedoVmS9z2BiA_JCyr0tgPBqvbVN8sZRzBl8fD6lJHYL5S65h6CXFjEdqbEMXr7qqqbxpleUpsx0i8goL_tq8qE49j_u1zvW9q5YmQwT4lW9YxvFY33If19HLNw5EV27If4lf_hhncG3x61IidHX0aeoCtlM2CKIG1GR8"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm uppercase">YOU (KINETIC_01)</h4>
+<p class="font-label text-[10px] text-on-surface-variant uppercase tracking-widest">+240 XP TODAY</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline font-black italic text-xl text-on-surface">3.2K</span>
+<p class="font-label text-[10px] text-primary uppercase tracking-widest">RANK UP SOON</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-[#131313]/90 backdrop-blur-2xl border-t border-white/5 shadow-[0_-8px_32px_rgba(0,0,0,0.5)] flex justify-around items-center px-4 pb-safe z-50">
+<a class="flex flex-col items-center justify-center text-gray-500 hover:bg-[#201f1f] rounded-xl transition-all p-2 active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 hover:bg-[#201f1f] rounded-xl transition-all p-2 active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="add_box">add_box</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">LOG</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#00F0FF] drop-shadow-[0_0_8px_rgba(0,240,255,0.6)] hover:bg-[#201f1f] rounded-xl transition-all p-2 active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">RANK</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 hover:bg-[#201f1f] rounded-xl transition-all p-2 active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">PROFILE</span>
+</a>
+</nav>
+</body></html>

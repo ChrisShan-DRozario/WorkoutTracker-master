@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KINETIC Activity Logger</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#002e52",
+                        "surface-dim": "#0e0e0e",
+                        "on-error-container": "#ffa8a3",
+                        "on-primary-fixed": "#003f43",
+                        "outline": "#777575",
+                        "primary-fixed-dim": "#00deec",
+                        "inverse-on-surface": "#565554",
+                        "inverse-surface": "#fcf8f8",
+                        "surface-bright": "#2c2c2c",
+                        "background": "#0e0e0e",
+                        "surface-tint": "#8ff5ff",
+                        "on-surface-variant": "#adaaaa",
+                        "primary-dim": "#00deec",
+                        "on-tertiary-fixed-variant": "#003b68",
+                        "tertiary-fixed-dim": "#51a7fe",
+                        "tertiary-dim": "#4aa2f9",
+                        "outline-variant": "#494847",
+                        "on-primary": "#005d63",
+                        "primary-fixed": "#00eefc",
+                        "on-secondary-fixed-variant": "#903100",
+                        "error-dim": "#d7383b",
+                        "on-tertiary-fixed": "#001930",
+                        "secondary-dim": "#ff7439",
+                        "primary": "#8ff5ff",
+                        "on-primary-container": "#005359",
+                        "error-container": "#9f0519",
+                        "on-secondary-container": "#fff6f3",
+                        "secondary-container": "#a73a00",
+                        "secondary-fixed-dim": "#ffb194",
+                        "on-background": "#ffffff",
+                        "primary-container": "#00eefc",
+                        "on-primary-fixed-variant": "#005e64",
+                        "surface-container-high": "#201f1f",
+                        "secondary-fixed": "#ffc4af",
+                        "tertiary-container": "#4aa2f9",
+                        "secondary": "#ff7439",
+                        "surface-container-lowest": "#000000",
+                        "tertiary": "#65afff",
+                        "tertiary-fixed": "#72b5ff",
+                        "error": "#ff716c",
+                        "surface-container-highest": "#262626",
+                        "on-error": "#490006",
+                        "inverse-primary": "#006a71",
+                        "surface-container-low": "#131313",
+                        "surface-container": "#1a1919",
+                        "surface": "#0e0e0e",
+                        "on-tertiary-container": "#00213e",
+                        "surface-variant": "#262626",
+                        "on-surface": "#ffffff",
+                        "on-secondary": "#3f1100",
+                        "on-secondary-fixed": "#611e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Space Grotesk', sans-serif; }
+        .kinetic-ring {
+            stroke-dasharray: 283;
+            stroke-dashoffset: 70;
+            transition: stroke-dashoffset 0.5s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#0e0e0e]/80 backdrop-blur-xl fixed top-0 w-full z-50 flex justify-between items-center px-6 h-20 w-full bg-gradient-to-b from-[#131313] to-transparent shadow-[0_4px_24px_rgba(0,240,255,0.15)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-primary/30">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close-up portrait of a determined athlete with sweat on brow, dramatic neon blue lighting against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZyRur7V7FSJkG_cpjifTcBH4sL7SFIX8h_0Huw6IXQ9OExkvhNwroKQaPz1y1BF83qrvlduy3GZ_tkPMwbee9rihYhp0YK_pod2uxTdlPZbH_rzJnFrcxMEgb4gPeXYCn_9BUC_RvDW17oHOtkIPgQDP9Hm72xEQ5x5czDF4wGWbmGO79q1LSjnjXGN3gvtZDq8zgU8SMOcINVuey6Ny3WJVEYFNW3VXAW3iuvdAOSFcrtLPMyQ9XCfE8LxLhmdMLMSv-M1pm2RE"/>
+</div>
+</div>
+<h1 class="text-2xl font-black italic tracking-tighter text-[#00F0FF] font-['Space_Grotesk'] uppercase">KINETIC</h1>
+<button class="text-[#00F0FF] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6 space-y-8 max-w-lg mx-auto">
+<!-- Daily Progress Section -->
+<section class="relative flex flex-col items-center justify-center py-6">
+<div class="relative w-64 h-64">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container-highest" cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-width="8"></circle>
+<!-- Progress Gradient Path -->
+<circle class="kinetic-ring" cx="50" cy="50" fill="none" r="45" stroke="url(#kineticGradient)" stroke-linecap="round" stroke-width="8"></circle>
+<defs>
+<lineargradient id="kineticGradient" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ff7439"></stop>
+<stop offset="100%" stop-color="#8ff5ff"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-5xl font-black headline tracking-tighter">75<span class="text-primary text-2xl">%</span></span>
+<span class="text-on-surface-variant text-xs font-bold tracking-widest uppercase">Daily Goal</span>
+</div>
+</div>
+<div class="mt-6 text-center">
+<h2 class="headline text-2xl font-bold uppercase italic leading-tight">Crushing The Flow</h2>
+<p class="text-on-surface-variant text-sm mt-1">2,450 / 3,000 Reps Target</p>
+</div>
+</section>
+<!-- Exercise Selector (Icon Based) -->
+<section class="grid grid-cols-4 gap-3">
+<button class="flex flex-col items-center justify-center p-4 rounded-xl bg-primary-container text-on-primary-container shadow-[0_0_15px_rgba(143,245,255,0.3)] transition-all">
+<span class="material-symbols-outlined mb-2" data-icon="push_ups" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+<span class="font-bold text-[10px] tracking-tighter">PUSH</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl bg-surface-container-high text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined mb-2" data-icon="pull_ups">exercise</span>
+<span class="font-bold text-[10px] tracking-tighter">PULL</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl bg-surface-container-high text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined mb-2" data-icon="sit_ups">accessibility_new</span>
+<span class="font-bold text-[10px] tracking-tighter">CORE</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl bg-surface-container-high text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined mb-2" data-icon="dumbbells">handyman</span>
+<span class="font-bold text-[10px] tracking-tighter">LOAD</span>
+</button>
+</section>
+<!-- Log Your Reps Card -->
+<section class="bg-surface-container-low rounded-[2rem] p-8 shadow-2xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-8xl" data-icon="add_task">add_task</span>
+</div>
+<div class="relative z-10">
+<h3 class="headline text-on-surface-variant text-xs font-bold tracking-[0.2em] uppercase mb-8">Current Session: Push-ups</h3>
+<div class="flex items-center justify-between mb-10">
+<button class="w-16 h-16 rounded-full bg-surface-container-highest text-secondary flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-4xl" data-icon="remove">remove</span>
+</button>
+<div class="text-center">
+<span class="text-8xl font-black headline tracking-tighter block leading-none">42</span>
+<span class="text-primary font-bold tracking-widest text-xs uppercase">Reps</span>
+</div>
+<button class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-[0_0_20px_rgba(143,245,255,0.4)] active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-4xl" data-icon="add">add</span>
+</button>
+</div>
+<button class="w-full h-16 bg-gradient-to-r from-primary to-primary-container rounded-full text-on-primary font-black headline tracking-widest uppercase flex items-center justify-center gap-3 active:scale-95 transition-all">
+                    LOG REPS
+                    <span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+</button>
+</div>
+</section>
+<!-- Secondary Stats Bento -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-high p-6 rounded-3xl border-l-4 border-secondary">
+<span class="text-secondary material-symbols-outlined text-3xl mb-2" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<div class="text-2xl font-black headline">420</div>
+<div class="text-on-surface-variant text-[10px] font-bold uppercase tracking-widest">Kcal Burnt</div>
+</div>
+<div class="bg-surface-container-high p-6 rounded-3xl border-l-4 border-primary">
+<span class="text-primary material-symbols-outlined text-3xl mb-2" data-icon="timer">timer</span>
+<div class="text-2xl font-black headline">18:45</div>
+<div class="text-on-surface-variant text-[10px] font-bold uppercase tracking-widest">Active Time</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-safe bg-[#131313]/90 backdrop-blur-2xl rounded-t-3xl z-50 border-t border-white/5 shadow-[0_-8px_32px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-gray-500 hover:bg-[#201f1f] rounded-xl transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest uppercase">DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#00F0FF] drop-shadow-[0_0_8px_rgba(0,240,255,0.6)] hover:bg-[#201f1f] rounded-xl transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="add_box" style="font-variation-settings: 'FILL' 1;">add_box</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest uppercase">LOG</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 hover:bg-[#201f1f] rounded-xl transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest uppercase">RANK</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 hover:bg-[#201f1f] rounded-xl transition-all active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest uppercase">PROFILE</span>
+</a>
+</nav>
+</body></html>

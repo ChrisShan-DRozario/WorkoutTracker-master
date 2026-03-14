@@ -1,0 +1,80 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: "class",
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "on-tertiary": "#002e52",
+        "surface-dim": "#0e0e0e",
+        "on-error-container": "#ffa8a3",
+        "on-primary-fixed": "#003f43",
+        "outline": "#777575",
+        "primary-fixed-dim": "#00deec",
+        "inverse-on-surface": "#565554",
+        "inverse-surface": "#fcf8f8",
+        "surface-bright": "#2c2c2c",
+        "background": "#0e0e0e",
+        "surface-tint": "#8ff5ff",
+        "on-surface-variant": "#adaaaa",
+        "primary-dim": "#00deec",
+        "on-tertiary-fixed-variant": "#003b68",
+        "tertiary-fixed-dim": "#51a7fe",
+        "tertiary-dim": "#4aa2f9",
+        "outline-variant": "#494847",
+        "on-primary": "#005d63",
+        "primary-fixed": "#00eefc",
+        "on-secondary-fixed-variant": "#903100",
+        "error-dim": "#d7383b",
+        "on-tertiary-fixed": "#001930",
+        "secondary-dim": "#ff7439",
+        "primary": "#8ff5ff",
+        "on-primary-container": "#005359",
+        "error-container": "#9f0519",
+        "on-secondary-container": "#fff6f3",
+        "secondary-container": "#a73a00",
+        "secondary-fixed-dim": "#ffb194",
+        "on-background": "#ffffff",
+        "primary-container": "#00eefc",
+        "on-primary-fixed-variant": "#005e64",
+        "surface-container-high": "#201f1f",
+        "secondary-fixed": "#ffc4af",
+        "tertiary-container": "#4aa2f9",
+        "secondary": "#ff7439",
+        "surface-container-lowest": "#000000",
+        "tertiary": "#65afff",
+        "tertiary-fixed": "#72b5ff",
+        "error": "#ff716c",
+        "surface-container-highest": "#262626",
+        "on-error": "#490006",
+        "inverse-primary": "#006a71",
+        "surface-container-low": "#131313",
+        "surface-container": "#1a1919",
+        "surface": "#0e0e0e",
+        "on-tertiary-container": "#00213e",
+        "surface-variant": "#262626",
+        "on-surface": "#ffffff",
+        "on-secondary": "#3f1100",
+        "on-secondary-fixed": "#611e00"
+      },
+      borderRadius: {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.5rem",
+        "full": "0.75rem"
+      },
+      fontFamily: {
+        "headline": ["Space Grotesk", "sans-serif"],
+        "body": ["Manrope", "sans-serif"],
+        "label": ["Manrope", "sans-serif"]
+      }
+    },
+  },
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/container-queries')
+  ],
+}
